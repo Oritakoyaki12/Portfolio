@@ -1,5 +1,6 @@
 // All site text, links, projects and experience live here.
 // Edit this file to update the site. No component changes needed.
+import profileImage from "./assets/profile.JPG";
 
 export const settings = {
   name: "Racy Ledres", // TODO: confirm display name
@@ -9,14 +10,15 @@ export const settings = {
   locationLine: "Manila, Philippines. Open to roles in the Philippines and the UAE.",
   showLocationLine: false, // TODO: decide
   email: "you@example.com", // TODO: real email
-  linkedinUrl: "https://www.linkedin.com/in/your-handle", // TODO
-  instagramUrl: "https://www.instagram.com/your-creative-account", // TODO
-  mediumUrl: "https://medium.com/@your-handle", // TODO
+  linkedinUrl: "www.linkedin.com/in/racy-ledres", // TODO
+  instagramUrl: "https://www.instagram.com/cyy.creates/", // TODO
+  mediumUrl: "https://medium.com/@cyled.business", // TODO
   showMedium: false, // set true after your first published article
-  cvUrl: "/cv.pdf", // put your CV PDF in /public/cv.pdf or use a shareable link
+  cvUrl: "https://docs.google.com/document/d/1Hk3kWGBi6cxrq5SVGsHik7TPtaeA385VN5Hzias5PEY/edit?usp=sharing", // put your CV PDF in /public/cv.pdf or use a shareable link
 };
 
 export const hero = {
+  profileImage: profileImage,
   headlinePre: "I turn messy workflows into products people can",
   headlineHighlight: "actually",
   headlinePost: "use.",

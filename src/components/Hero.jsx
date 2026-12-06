@@ -1,4 +1,3 @@
-import { User } from "lucide-react";
 import { settings, hero } from "../content.js";
 import { Tag } from "./ui.jsx";
 
@@ -9,10 +8,14 @@ export default function Hero() {
         {/* Portrait first on mobile */}
         <div className="relative order-first mx-auto w-full max-w-sm lg:order-last lg:max-w-md">
           <div aria-hidden="true" className="absolute -right-4 -top-4 h-40 w-40 rounded-full bg-marigold" />
-          <div role="img" aria-label="Portrait placeholder"
-            className="relative flex aspect-[4/5] items-center justify-center rounded-[24px] border-[1.5px] border-ink bg-peach text-muted shadow-hard">
-            <User size={72} strokeWidth={1.5} aria-hidden="true" />
-          </div>
+          {hero.profileImage && (
+            <img
+              src={hero.profileImage}
+              alt={`${settings.name}, profile portrait`}
+              fetchPriority="high"
+              className="relative aspect-[4/5] w-full rounded-[24px] border-[1.5px] border-ink bg-peach object-cover object-top shadow-hard"
+            />
+          )}
           <span className="sticker absolute -bottom-4 -left-2 sm:-left-6">{hero.sticker}</span>
         </div>
 
