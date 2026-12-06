@@ -9,7 +9,7 @@ export const settings = {
   availabilityLine: "Open to internship roles starting January 2027", // TODO: confirm wording and OJT rules
   locationLine: "Manila, Philippines. Open to roles in the Philippines and the UAE.",
   showLocationLine: false, // TODO: decide
-  email: "you@example.com", // TODO: real email
+  email: "cyled.business@gmail.com", // TODO: real email
   linkedinUrl: "https://www.linkedin.com/in/racy-ledres/", // TODO
   instagramUrl: "https://www.instagram.com/cyy.creates/", // TODO
   mediumUrl: "https://medium.com/@cyled.business", // TODO
@@ -114,11 +114,10 @@ export const experience = [
 ];
 
 export const about = {
-  // Roughly 80 to 120 words. Rewrite in your voice.
   paragraphs: [
     "I study Information Systems at TUP Manila, and the part I love is the space between people, process and product. I'm the one asking why it works that way and what it should do instead.",
     "I've run drive tests across three telecom networks, built a member tracker for a campus community, and I'm leading the analysis on a capstone.",
-    "Outside the work: [PLACEHOLDER: one or two real personal details that show personality].",
+    "Outside the work: I'm a full time furm mom, a part time music lover, and a mercury retro-blamer. I play ukulele and keyboards. I write songs and poems. I read and watch movies and shows. I like to think about how things work, why it work like that, and how they could work better.",
   ],
   photo: null, // optional second photo path
 };
