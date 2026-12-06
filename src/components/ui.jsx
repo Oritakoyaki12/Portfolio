@@ -25,8 +25,8 @@ export function Section({ id, tone = "cream", children }) {
   );
 }
 
-export function Tag({ children, marigold = false }) {
-  return <span className={`tag ${marigold ? "tag-marigold" : ""}`}>{children}</span>;
+export function Tag({ children, forest = false }) {
+  return <span className={`tag ${forest ? "tag-forest" : ""}`}>{children}</span>;
 }
 
 export function Cover({ src, title, ratio = "16 / 10", tone = "cream" }) {

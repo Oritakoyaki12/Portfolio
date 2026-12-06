@@ -10,7 +10,7 @@ export const settings = {
   locationLine: "Manila, Philippines. Open to roles in the Philippines and the UAE.",
   showLocationLine: false, // TODO: decide
   email: "you@example.com", // TODO: real email
-  linkedinUrl: "www.linkedin.com/in/racy-ledres", // TODO
+  linkedinUrl: "https://www.linkedin.com/in/racy-ledres/", // TODO
   instagramUrl: "https://www.instagram.com/cyy.creates/", // TODO
   mediumUrl: "https://medium.com/@cyled.business", // TODO
   showMedium: false, // set true after your first published article

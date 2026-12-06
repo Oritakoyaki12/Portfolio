@@ -30,7 +30,7 @@ function CaseCard({ p }) {
     <article className="card card-lift flex h-full flex-col overflow-hidden">
       <Cover src={p.coverImage} title={p.title} tone="cream" />
       <div className="flex flex-1 flex-col p-6">
-        {tagText(p) && <div><Tag marigold>{tagText(p)}</Tag></div>}
+        {tagText(p) && <div><Tag forest>{tagText(p)}</Tag></div>}
         <h3 className="mt-4">{p.title}</h3>
         <p className="mt-2 text-muted">{p.tagline}</p>
         <ul className="mt-4 flex flex-wrap gap-2" aria-label="Skills">
@@ -120,7 +120,7 @@ export function HowIThink() {
                 <ul className="mt-auto flex flex-wrap gap-x-2 gap-y-3 pt-5" aria-label="Proof">
                   {s.proof.map((pr) => (
                     <li key={pr.label}>
-                      <a href={pr.href} className="tag tag-marigold hit hover:bg-cream">Proof: {pr.label}</a>
+                      <a href={pr.href} className="tag tag-forest hit hover:bg-cream hover:text-ink">Proof: {pr.label}</a>
                     </li>
                   ))}
                 </ul>
@@ -225,9 +225,9 @@ export function Contact() {
           </ul>
         </Reveal>
       </Section>
-      <footer className="border-t-[1.5px] border-ink bg-cream py-8">
-        <div className="mx-auto flex max-w-[1120px] flex-col items-center justify-between gap-2 px-6 text-sm text-muted sm:flex-row">
-          <Wordmark className="!text-ink" />
+      <footer className="border-t-[1.5px] border-ink bg-forest py-8 text-cream">
+        <div className="mx-auto flex max-w-[1120px] flex-col items-center justify-between gap-2 px-6 text-sm sm:flex-row">
+          <Wordmark className="!text-cream" />
           <p>{contact.signoff}</p>
           <p>© {new Date().getFullYear()} {settings.name}</p>
         </div>
