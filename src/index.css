@@ -8,6 +8,7 @@
   --color-sand: #E5D9C8;
   --color-tomato: #E8553D;
   --color-tomato-deep: #C23B25;
+  --color-marigold: #F4C15D;
   --color-forest: #1F4D3A;       /* new */
   --color-forest-deep: #153828;  /* new: hover/pressed states */
   --font-display: "Fraunces", Georgia, serif;
@@ -134,4 +135,28 @@ h3 { font-weight: 600; font-size: 20px; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
   .btn:hover, .card-lift:hover { transform: none; }
+}
+
+
+/* Splash: wave wordmark */
+.splash { transition: transform 450ms cubic-bezier(0.7, 0, 0.2, 1); }
+.splash.is-leaving { transform: translateY(-100%); }
+
+.splash-letter {
+  display: inline-block;
+  animation: splash-wave 450ms ease-out both;
+}
+.splash-dot {
+  display: inline-block;
+  animation: splash-drop 450ms 450ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes splash-wave {
+  0%   { opacity: 0; transform: translateY(0.5em); }
+  60%  { opacity: 1; transform: translateY(-0.18em); } /* the crest */
+  100% { opacity: 1; transform: none; }
+}
+@keyframes splash-drop {
+  from { opacity: 0; transform: translateY(-1.5em); }
+  to   { opacity: 1; transform: none; }
 }

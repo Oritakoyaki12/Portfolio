@@ -1,6 +1,6 @@
 // All site text, links, projects and experience live here.
 // Edit this file to update the site. No component changes needed.
-import profileImage from "./assets/profile.JPG";
+import profileImage from "./assets/profile-optimized.jpg";
 
 export const settings = {
   name: "Racy Ledres", // TODO: confirm display name
@@ -117,7 +117,7 @@ export const about = {
   paragraphs: [
     "I study Information Systems at TUP Manila, and the part I love is the space between people, process and product. I'm the one asking why it works that way and what it should do instead.",
     "I've run drive tests across three telecom networks, built a member tracker for a campus community, and I'm leading the analysis on a capstone.",
-    "Outside the work: I'm a full time furm mom, a part time music lover, and a mercury retro-blamer. I play ukulele and keyboards. I write songs and poems. I read and watch movies and shows. I like to think about how things work, why it work like that, and how they could work better.",
+    "Outside the work: I'm a fur mom, a music lover, and a mercury retro-blamer. I play ukulele and keyboards. I write songs and poems. I read and watch movies and shows. I like to think about how things work, why it work like that, and how they could work better.",
   ],
   photo: null, // optional second photo path
 };
